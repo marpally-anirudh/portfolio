@@ -1,0 +1,115 @@
+{
+  "personalInfo": {
+    "name": "Marpally Anirudh",
+    "noticePeriod": "Immediate",
+    "location": "Hyderabad, Telangana, India",
+    "openTo": ["Remote", "Bangalore", "Hyderabad"],
+    "yearsOfExperience": "4.2+",
+    "visa": "Indian national — no visa sponsorship required for India-based roles",
+    "email": "anirudh.marpally.diat@gmail.com",
+    "phone": "+91 79931 24879",
+    "github": "https://github.com/marpally-anirudh",
+    "linkedin": "https://www.linkedin.com/in/anirudh-marpally",
+    "huggingface": "https://huggingface.co/anirudhmarpally"
+  },
+  "experience": [
+    {
+      "title": "Junior Software Engineer (Java / backend)",
+      "company": "Union Pacific Railroad",
+      "employer": "Concentrix Catalyst",
+      "clientContext": "Mission-critical railroad operations: scheduling, movement data, enterprise integrations",
+      "period": "March 2022 – Present",
+      "achievements": [
+        "Architected event-driven microservices with Spring Boot and Apache Kafka for high-volume real-time railroad events.",
+        "Designed ML-powered Smart ETA prediction replacing legacy systems (~35% improvement in arrival forecast accuracy) with real-time pipelines.",
+        "Built resilient REST APIs with circuit breakers, load balancing, and retries for cross-system communication.",
+        "Led Java 8 → Java 17 modernization across 200+ services; raised coverage from ~60% to 90%+ with zero-downtime deployments.",
+        "Remediated 100+ critical vulnerabilities; strengthened secrets management and security posture.",
+        "JUnit/Mockito suites, PITest thresholds 85%+, ~90% coverage; ~80% reduction in production defects attributed to testing discipline."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Reasoning-based LLM (mathematical understanding)",
+      "description": "Research prototype for multi-step secondary-level math: structured reasoning and verifiable intermediate steps—not answer-only pattern matching. Active evaluation and fine-tuning experiments.",
+      "tech": ["Python", "LLM evaluation", "Fine-tuning experiments"],
+      "status": "In progress (Oct 2025 – present)"
+    },
+    {
+      "name": "TeLLaMA — Telugu GPT-style LM",
+      "description": "Decoder-only transformer for Telugu: custom BPE tokenizer, PyTorch training from scratch, checkpoints and Hugging Face Space demo for low-resource Telugu text generation.",
+      "tech": ["PyTorch", "Transformers", "Hugging Face", "Python"],
+      "links": [
+        { "label": "GitHub", "url": "https://github.com/marpally-anirudh/telugu-gpt" },
+        { "label": "Live demo", "url": "https://huggingface.co/spaces/anirudhmarpally/TeLLaMA" }
+      ],
+      "status": "Training complete; evaluation & corpus expansion ongoing"
+    },
+    {
+      "name": "Cineworld — movie booking",
+      "description": "Full-stack portfolio demo: Spring Boot REST API, JPA/H2, transactional seat booking, React + TypeScript + Vite SPA; Docker; deployed on Render.",
+      "tech": ["Spring Boot", "React", "TypeScript", "Vite", "Docker"],
+      "links": [
+        { "label": "GitHub", "url": "https://github.com/marpally-anirudh/cineworld" },
+        { "label": "Live demo", "url": "https://cineworld-web.onrender.com/" }
+      ]
+    },
+    {
+      "name": "Educational center course management",
+      "description": "Spring Boot + Spring Data JPA domain for courses, instructors, students; optimized Oracle/JPA fetch strategies and admin CRUD workloads.",
+      "tech": ["Spring Boot", "Spring Data JPA", "Oracle"]
+    }
+  ],
+  "skills": {
+    "languagesFrameworks": ["Java (8–17)", "Spring Boot", "Spring Data JPA", "Hibernate", "REST APIs"],
+    "databases": ["Oracle", "MySQL", "Query optimization", "Indexing", "Stored procedures"],
+    "messaging": ["Apache Kafka", "Asynchronous processing"],
+    "testing": ["JUnit 5", "Mockito", "SonarQube", "PITest"],
+    "devops": ["Git", "Maven", "GitHub Actions", "Jenkins", "Docker"],
+    "ml": ["PyTorch", "Hugging Face", "Transformer training", "Predictive analytics integration"],
+    "other": ["Agile (Scrum)", "JIRA", "System design"]
+  },
+  "faqs": [
+    {
+      "question": "What is your notice period?",
+      "answer": "Immediate availability / notice period is Immediate — confirm exact joining timeline with me over email.",
+      "keywords": ["notice", "join", "joining", "available", "availability", "start date"]
+    },
+    {
+      "question": "Where are you based and open to relocate?",
+      "answer": "Based in Hyderabad. Open to Remote, Bangalore, or Hyderabad. Prefer arrangements we can align on early in the process.",
+      "keywords": ["location", "hyderabad", "remote", "bangalore", "relocate", "onsite"]
+    },
+    {
+      "question": "How much Java experience do you have?",
+      "answer": "4.2+ years in production Java, mostly Spring Boot microservices, Kafka, Oracle/MySQL, REST integrations, testing (JUnit/Mockito/PITest/Sonar), and CI/CD (Jenkins, GitHub Actions, Docker). Led Java 8→17 modernization across many services.",
+      "keywords": ["java", "experience", "years", "spring", "backend"]
+    },
+    {
+      "question": "What did you do at Union Pacific / Concentrix?",
+      "answer": "Backend engineering via Concentrix Catalyst for Union Pacific Railroad: Kafka microservices, Smart ETA ML platform (~35% forecast accuracy gain), resilient REST APIs with resilience patterns, Java 17 migration for 200+ services, security remediation (100+ vulns), and strong testing culture (90%+ coverage, mutation thresholds).",
+      "keywords": ["uprr", "union pacific", "concentrix", "railroad", "kafka", "work", "role"]
+    },
+    {
+      "question": "Do you work with ML or LLMs?",
+      "answer": "Yes. Production-facing predictive work includes Smart ETA pipelines. Separately I build LLM-side projects: a Telugu GPT-style model (TeLLaMA — PyTorch, Hugging Face demo) and an ongoing math-reasoning LLM prototype. I like pairing solid Java services with AI where it fits.",
+      "keywords": ["ml", "llm", "ai", "pytorch", "huggingface", "telugu", "transformer", "eta"]
+    },
+    {
+      "question": "How can I see your code demos?",
+      "answer": "GitHub: github.com/marpally-anirudh — Cineworld live site at cineworld-web.onrender.com; TeLLaMA Space at huggingface.co/spaces/anirudhmarpally/TeLLaMA; Telugu LM repo at github.com/marpally-anirudh/telugu-gpt.",
+      "keywords": ["github", "demo", "portfolio", "project", "link", "cineworld", "tellama"]
+    },
+    {
+      "question": "What is your email and phone?",
+      "answer": "Email: anirudh.marpally.diat@gmail.com · Phone: +91 79931 24879. Prefer email for detailed threads.",
+      "keywords": ["email", "contact", "phone", "reach", "mail"]
+    },
+    {
+      "question": "What databases and messaging do you use?",
+      "answer": "Databases: Oracle and MySQL with indexing-aware SQL and JPA tuning. Messaging: Apache Kafka for asynchronous, event-driven microservices.",
+      "keywords": ["oracle", "mysql", "database", "kafka", "sql", "jpa"]
+    }
+  ]
+}
